@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korean-jjigae-guide-kimchi-doenjang-sundubu.html',
+      category: 'homecooking',
+      categoryLabel: 'Home Cooking',
+      kicker: 'Three stews, one method',
+      title: 'Kimchi, Doenjang & Sundubu Jjigae: A Home Cook\'s Guide to Korean Stews',
+      shortTitle: 'Kimchi, doenjang & sundubu jjigae: a home cook\'s guide',
+      excerpt: 'How kimchi-jjigae, doenjang-jjigae and sundubu-jjigae are built: anchovy-kelp stock or rice water, the fermentation each one wants, how the heat and timing change, which tofu to use, and a ttukbaegi versus a pot for four.',
+      image: 'images/jjigae-doenjang-ttukbaegi.webp',
+      imageAlt: 'A dark ttukbaegi earthenware pot of doenjang jjigae with tofu cubes, zucchini and a red chili on a woven mat',
+      date: '2026-12-24T17:30:00+09:00',
+      displayDate: '24 December 2026',
+      readTime: '11 min read'
+    },
+    {
       slug: 'korean-pantry-guide-gochujang-doenjang-ganjang-sesame-oil.html',
       category: 'pantry',
       categoryLabel: 'Pantry',

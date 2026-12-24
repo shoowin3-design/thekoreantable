@@ -1,8 +1,10 @@
 # Image sources — The Korean Table
 
-Every photograph on this site is a real photograph published for commercial reuse with attribution. All but one are from **Korea Tourism Organization Photo Korea** (한국관광공사 포토코리아, phoko.visitkorea.or.kr), published under **KOGL Type 1 (공공누리 제1유형)** — free for commercial and non-commercial use, modification allowed, attribution required. Credit format: `ⓒ Korea Tourism Organization Photo Korea — photographer (KOGL Type 1)`. One image (the sesame oil bottle) is from **Wikimedia Commons**, published under **CC BY-SA 3.0**.
+Every photograph on this site is a real photograph published for commercial reuse with attribution. The first 24 images (Articles 1–2) are from **Korea Tourism Organization Photo Korea** (한국관광공사 포토코리아, phoko.visitkorea.or.kr), published under **KOGL Type 1 (공공누리 제1유형)** — free for commercial and non-commercial use, modification allowed, attribution required; credit format: `ⓒ Korea Tourism Organization Photo Korea — photographer (KOGL Type 1)`. One image (the sesame oil bottle) is from **Wikimedia Commons**, published under **CC BY-SA 3.0**.
 
-All images were downloaded at full resolution from the official API/CDN, converted to WebP (long edge 1600 px; three gochujang portraits cropped to 3:2 at 720 × 480; the sesame oil bottle 1200 px wide). No watermarks from stock agencies, no close-up faces of identifiable people, no photos from other blogs.
+The 12 images for Article 3 (the jjigae guide) are all from **Wikimedia Commons** under **CC0**, **CC BY 2.0**, **CC BY-SA 3.0** and **CC BY-SA 4.0** — free for commercial reuse; attribution is required for the CC BY and CC BY-SA licences, and given in every caption and in the table below for all of them. The CC BY-SA images are resized/cropped derivatives shared under the same licence.
+
+All images were downloaded from the official API/CDN or Wikimedia Commons and converted to WebP (long edge 1600 px; three gochujang portraits cropped to 3:2 at 720 × 480; the sesame oil bottle 1200 px wide; the dried-kelp image 1400 × 933; square Wikimedia originals cropped to 3:2). No watermarks from stock agencies, no close-up faces of identifiable people, no photos from other blogs.
 
 | File | Dimensions | Size | Title | Photographer | Photo Korea ID | Original date | License | Used on |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -30,6 +32,18 @@ All images were downloaded at full resolution from the official API/CDN, convert
 | `jangdokdae-temple-jars.webp` | 1600 × 1065 | 151 KB | 세종 영평사 — Sejong Yeongpyeongsa Temple | 노희완 (Noh Heewan) | `8QnYPo` | 2024-10 | KOGL Type 1 | Reserve (fermentation / storage) |
 | `bibimbap-brass-bowl.webp` | 1600 × 1067 | 155 KB | 전주비빔밥 — Jeonju Bibimbap(Jeonju-style Bibimbap) | 디엔에이스튜디오 (DNA Studio) | `wlYttG` | 2021-11 | KOGL Type 1 | Article 2 — first five dishes |
 | `sesame-oil-bottle.webp` | 1200 × 1930 | 40 KB | Toasted sesame oil in a glass bottle | Rainer Zenz | — (Wikimedia Commons: `Sesamöl-1.jpg`) | 2005 | CC BY-SA 3.0 | Article 2 — sesame oil section |
+| `jjigae-doenjang-ttukbaegi.webp` | 1600 × 1068 | 267 KB | Doenjang-jjigae | jyleen21 | — (Wikimedia Commons: `Doenjang-jjigae.jpg`) | 2015-05-02 | CC0 | Article 3 — cover |
+| `jjigae-kimchi-ttukbaegi.webp` | 1600 × 1067 | 267 KB | Kimchi jjigae - San Francisco, CA | Daderot | — (Wikimedia Commons: `Kimchi jjigae - San Francisco, CA.jpg`) | 2024-01-05 | CC0 | Article 3 — ttukbaegi section (cropped 3:2) |
+| `jjigae-kimchi-pot.webp` | 1600 × 1200 | 164 KB | Gimchi-jjigae 2 | lazy fri13th | — (Wikimedia Commons: `Gimchi-jjigae 2.jpg`) | 2019-03-31 | CC BY 2.0 | Article 3 — kimchi-jjigae section |
+| `jjigae-kimchi-tofu-closeup.webp` | 1600 × 1067 | 95 KB | Kimchi jjigae with tofu | Teemeah | — (Wikimedia Commons: `Kimchi jjigae with tofu.jpg`) | 2015-05-30 | CC BY-SA 4.0 | Article 3 — kimchi-jjigae section |
+| `jjigae-doenjang-closeup.webp` | 1600 × 1067 | 97 KB | Doenjang-jjigae 3 | 이동원 | — (Wikimedia Commons: `Doenjang-jjigae 3.jpg`) | 2018-05-09 | CC0 | Article 3 — doenjang-jjigae section |
+| `jjigae-sundubu-haemul.webp` | 1600 × 1200 | 216 KB | Haemul-sundubu-jjigae | Ajumeoni | — (Wikimedia Commons: `Haemul-sundubu-jjigae.jpg`) | 2018-11-24 | CC0 | Article 3 — sundubu-jjigae section |
+| `jjigae-sundubu-jeongol.webp` | 1600 × 1200 | 218 KB | Sundubu-jeongol | lazy fri13th | — (Wikimedia Commons: `Sundubu-jeongol.jpg`) | 2019-02-07 | CC BY 2.0 | Article 3 — sundubu-jjigae section |
+| `broth-myeolchi-radish.webp` | 1600 × 1195 | 289 KB | 멸치 무 맛국물 (anchovy and radish broth) | 15jooyunl | — (Wikimedia Commons: `멸치 무 맛국물.jpg`) | 2013-05-13 | CC BY-SA 3.0 | Article 3 — broth section |
+| `ingredient-dried-anchovies.webp` | 1600 × 1067 | 78 KB | Dae-myeolchi | freddy an | — (Wikimedia Commons: `Dae-myeolchi.jpg`) | 2017-07-14 | CC0 | Article 3 — broth section |
+| `ingredient-dried-kelp.webp` | 1400 × 933 | 375 KB | Dried kelp rolls | Fumikas Sagisavas | — (Wikimedia Commons: `Dried kelp rolls.jpg`) | 2024-07-01 | CC0 | Article 3 — broth section (cropped 3:2, 1400 px) |
+| `tofu-market-blocks.webp` | 1600 × 1200 | 156 KB | Korean food-Dubu-01 | yearofeats | — (Wikimedia Commons: `Korean food-Dubu-01.jpg`) | 2008-01-20 | CC BY 2.0 | Article 3 — tofu section |
+| `tofu-sundubu-bowl.webp` | 1600 × 1067 | 200 KB | Sun-dubu 9 | Scudsvlad | — (Wikimedia Commons: `Sun-dubu 9.jpg`) | 2020-09-12 | CC BY-SA 4.0 | Article 3 — tofu section (cropped 3:2) |
 
 ## How to verify a Photo Korea image
 
@@ -39,4 +53,23 @@ KOGL Type 1 terms (한국관광공사 포토코리아): 출처 표시 / 상업·
 
 Wikimedia Commons file: https://commons.wikimedia.org/wiki/File:Sesam%C3%B6l-1.jpg — author Rainer Zenz, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). The resized WebP is a derivative under the same license.
 
-— Compiled 24 December 2026.
+## Wikimedia Commons images (Article 3) — licence links
+
+All 12 images above were checked on Wikimedia Commons for licence and author before use. File pages:
+
+- `Doenjang-jjigae.jpg` — https://commons.wikimedia.org/wiki/File:Doenjang-jjigae.jpg — CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- `Kimchi jjigae - San Francisco, CA.jpg` — https://commons.wikimedia.org/wiki/File:Kimchi_jjigae_-_San_Francisco,_CA.jpg — CC0 1.0
+- `Gimchi-jjigae 2.jpg` — https://commons.wikimedia.org/wiki/File:Gimchi-jjigae_2.jpg — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+- `Kimchi jjigae with tofu.jpg` — https://commons.wikimedia.org/wiki/File:Kimchi_jjigae_with_tofu.jpg — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- `Doenjang-jjigae 3.jpg` — https://commons.wikimedia.org/wiki/File:Doenjang-jjigae_3.jpg — CC0 1.0
+- `Haemul-sundubu-jjigae.jpg` — https://commons.wikimedia.org/wiki/File:Haemul-sundubu-jjigae.jpg — CC0 1.0
+- `Sundubu-jeongol.jpg` — https://commons.wikimedia.org/wiki/File:Sundubu-jeongol.jpg — CC BY 2.0
+- `멸치 무 맛국물.jpg` — https://commons.wikimedia.org/wiki/File:%EB%A9%B8%EC%B9%98_%EB%AC%B4_%EB%A7%9B%EA%B5%AD%EB%AC%BC.jpg — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+- `Dae-myeolchi.jpg` — https://commons.wikimedia.org/wiki/File:Dae-myeolchi.jpg — CC0 1.0
+- `Dried kelp rolls.jpg` — https://commons.wikimedia.org/wiki/File:Dried_kelp_rolls.jpg — CC0 1.0
+- `Korean food-Dubu-01.jpg` — https://commons.wikimedia.org/wiki/File:Korean_food-Dubu-01.jpg — CC BY 2.0
+- `Sun-dubu 9.jpg` — https://commons.wikimedia.org/wiki/File:Sun-dubu_9.jpg — CC BY-SA 4.0
+
+Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (resized and, where noted, cropped WebP files) are shared under the same licence.
+
+— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3).
