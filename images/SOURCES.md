@@ -4,6 +4,8 @@ Every photograph on this site is a real photograph published for commercial reus
 
 The 12 images for Article 3 (the jjigae guide) are all from **Wikimedia Commons** under **CC0**, **CC BY 2.0**, **CC BY-SA 3.0** and **CC BY-SA 4.0** — free for commercial reuse; attribution is required for the CC BY and CC BY-SA licences, and given in every caption and in the table below for all of them. The CC BY-SA images are resized/cropped derivatives shared under the same licence.
 
+The 8 images for Article 4 (banchan culture & table etiquette) are also from **Wikimedia Commons** — **CC0** (2), **CC BY 2.0** (3), **CC BY 4.0** (1), **CC BY-SA 2.0** (1) and **CC BY-SA 2.0 KR** (1) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–3. The CC BY-SA images are resized derivatives shared under the same licence.
+
 All images were downloaded from the official API/CDN or Wikimedia Commons and converted to WebP (long edge 1600 px; three gochujang portraits cropped to 3:2 at 720 × 480; the sesame oil bottle 1200 px wide; the dried-kelp image 1400 × 933; square Wikimedia originals cropped to 3:2). No watermarks from stock agencies, no close-up faces of identifiable people, no photos from other blogs.
 
 | File | Dimensions | Size | Title | Photographer | Photo Korea ID | Original date | License | Used on |
@@ -44,6 +46,14 @@ All images were downloaded from the official API/CDN or Wikimedia Commons and co
 | `ingredient-dried-kelp.webp` | 1400 × 933 | 375 KB | Dried kelp rolls | Fumikas Sagisavas | — (Wikimedia Commons: `Dried kelp rolls.jpg`) | 2024-07-01 | CC0 | Article 3 — broth section (cropped 3:2, 1400 px) |
 | `tofu-market-blocks.webp` | 1600 × 1200 | 156 KB | Korean food-Dubu-01 | yearofeats | — (Wikimedia Commons: `Korean food-Dubu-01.jpg`) | 2008-01-20 | CC BY 2.0 | Article 3 — tofu section |
 | `tofu-sundubu-bowl.webp` | 1600 × 1067 | 200 KB | Sun-dubu 9 | Scudsvlad | — (Wikimedia Commons: `Sun-dubu 9.jpg`) | 2020-09-12 | CC BY-SA 4.0 | Article 3 — tofu section (cropped 3:2) |
+| `banchan-small-bowls.webp` | 1600 × 1070 | 173 KB | Banchan | ijs | — (Wikimedia Commons: `Banchan 2.jpg`) | 2005-12-22 | CC0 | Article 4 — cover |
+| `hanjeongsik-table-spread.webp` | 1600 × 1071 | 141 KB | Hanjeongsik, Korean full-course meal | egg (Hong, Yun Seon) | — (Wikimedia Commons: `Korean cuisine-Hanjeongsik-03.jpg`) | 2008-04-12 | CC BY 2.0 | Article 4 — shared table section |
+| `namul-bowl.webp` | 1600 × 1058 | 114 KB | Namul, sauteed vegetables in Korean cuisine | Janek Mann | — (Wikimedia Commons: `Korean cuisine-Namul-01.jpg`) | 2007-12-26 | CC BY 2.0 | Article 4 — namul section |
+| `gamja-jorim.webp` | 1600 × 1103 | 173 KB | Gamja jorim (Korean braised potato) | P1898 | — (Wikimedia Commons: `Gamja jorim Korean.jpg`) | 2026-02-22 | CC BY 4.0 | Article 4 — jorim & jangajji section |
+| `maneul-jangajji.webp` | 1400 × 1271 | 437 KB | Maneul-jangajji | wizdata | — (Wikimedia Commons: `Maneul-jangajji.jpg`) | 2003-12-27 | CC0 | Article 4 — jorim & jangajji section (1400 px) |
+| `jeon-green-pancake.webp` | 1600 × 1200 | 153 KB | Jeon, Korean pancake | karendotcom127 | — (Wikimedia Commons: `Korean pancake-Jeon-01.jpg`) | 2007-04-22 | CC BY 2.0 | Article 4 — jeon section |
+| `sujeo-spoon-chopsticks.webp` | 1600 × 1067 | 13 KB | Sujeo (spoon and chopsticks) | 국립국어원 (National Institute of Korean Language) | — (Wikimedia Commons: `Sujeo (spoon and chopsticks).jpg`) | 2010-12-19 | CC BY-SA 2.0 KR | Article 4 — sujeo section |
+| `table-setting-rice-soup.webp` | 1600 × 1200 | 97 KB | Korean table setting | Alan Chan | — (Wikimedia Commons: `Korean table setting-01.jpg`) | 2008-04-28 | CC BY-SA 2.0 | Article 4 — table setting section |
 
 ## How to verify a Photo Korea image
 
@@ -70,6 +80,19 @@ All 12 images above were checked on Wikimedia Commons for licence and author bef
 - `Korean food-Dubu-01.jpg` — https://commons.wikimedia.org/wiki/File:Korean_food-Dubu-01.jpg — CC BY 2.0
 - `Sun-dubu 9.jpg` — https://commons.wikimedia.org/wiki/File:Sun-dubu_9.jpg — CC BY-SA 4.0
 
-Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (resized and, where noted, cropped WebP files) are shared under the same licence.
+## Wikimedia Commons images (Article 4) — licence links
 
-— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3).
+All 8 images below were checked on Wikimedia Commons for licence and author before use. File pages:
+
+- `Banchan 2.jpg` — https://commons.wikimedia.org/wiki/File:Banchan_2.jpg — CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- `Korean cuisine-Hanjeongsik-03.jpg` — https://commons.wikimedia.org/wiki/File:Korean_cuisine-Hanjeongsik-03.jpg — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+- `Korean cuisine-Namul-01.jpg` — https://commons.wikimedia.org/wiki/File:Korean_cuisine-Namul-01.jpg — CC BY 2.0
+- `Gamja jorim Korean.jpg` — https://commons.wikimedia.org/wiki/File:Gamja_jorim_Korean.jpg — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- `Maneul-jangajji.jpg` — https://commons.wikimedia.org/wiki/File:Maneul-jangajji.jpg — CC0 1.0
+- `Korean pancake-Jeon-01.jpg` — https://commons.wikimedia.org/wiki/File:Korean_pancake-Jeon-01.jpg — CC BY 2.0
+- `Sujeo (spoon and chopsticks).jpg` — https://commons.wikimedia.org/wiki/File:Sujeo_(spoon_and_chopsticks).jpg — CC BY-SA 2.0 KR (https://creativecommons.org/licenses/by-sa/2.0/kr/)
+- `Korean table setting-01.jpg` — https://commons.wikimedia.org/wiki/File:Korean_table_setting-01.jpg — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+
+Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (resized WebP files) are shared under the same licence.
+
+— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4).

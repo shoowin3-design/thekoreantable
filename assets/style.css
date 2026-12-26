@@ -1211,6 +1211,9 @@ figcaption .credit { color: var(--muted-light); font-size: 10px; letter-spacing:
 .fact-table td strong { color: var(--ink); }
 .fact-table code { font-size: 12px; }
 
+/* Scroll-safe wrapper for wide comparison tables (Article 4+) */
+.table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
 .callout {
   position: relative;
   margin: 28px 0 30px;
@@ -1474,6 +1477,8 @@ figcaption .credit { color: var(--muted-light); font-size: 10px; letter-spacing:
   .fact-table { font-size: 12.5px; display: block; overflow-x: auto; }
   .fact-table thead, .fact-table tbody, .fact-table tr, .fact-table th, .fact-table td { }
   .fact-table th, .fact-table td { padding: 10px 11px; }
+  .table-wrap { margin: 26px 0 28px; }
+  .table-wrap .fact-table { display: table; width: 100%; min-width: 620px; margin: 0; overflow-x: visible; }
   .prose > p { font-size: 16px; line-height: 1.78; }
   .prose > p:first-of-type::first-letter { font-size: 58px; padding-right: 10px; }
   .prose h2 { gap: 10px; }

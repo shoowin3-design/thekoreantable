@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korean-banchan-culture-table-etiquette.html',
+      category: 'culture',
+      categoryLabel: 'Culture',
+      kicker: 'The shared table',
+      title: 'Banchan Culture & Korean Table Etiquette: How Side Dishes, Chopsticks, Spoons & Shared Meals Work',
+      shortTitle: 'Banchan culture & Korean table etiquette: the shared table, decoded',
+      excerpt: 'What banchan are and how the side-dish families differ — kimchi, namul, jorim, jangajji, jeon — plus the rules of sujeo, shared stews and dishes, refills, elders first, pouring a drink, restaurant versus home, and what to check for allergies and plant-based diets.',
+      image: 'images/banchan-small-bowls.webp',
+      imageAlt: 'A table of small white bowls filled with Korean banchan: kimchi, seasoned greens, pickled radish, cucumber and chilli side dishes',
+      date: '2026-12-26T17:30:00+09:00',
+      displayDate: '26 December 2026',
+      readTime: '14 min read'
+    },
+    {
       slug: 'korean-jjigae-guide-kimchi-doenjang-sundubu.html',
       category: 'homecooking',
       categoryLabel: 'Home Cooking',
