@@ -6,6 +6,8 @@ The 12 images for Article 3 (the jjigae guide) are all from **Wikimedia Commons*
 
 The 8 images for Article 4 (banchan culture & table etiquette) are also from **Wikimedia Commons** — **CC0** (2), **CC BY 2.0** (3), **CC BY 4.0** (1), **CC BY-SA 2.0** (1) and **CC BY-SA 2.0 KR** (1) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–3. The CC BY-SA images are resized derivatives shared under the same licence.
 
+The 8 images for Article 5 (Korean street food, market alleys & pojangmacha) are from **Wikimedia Commons** — **CC0** (3), **CC BY 2.0** (1), **CC BY 4.0** (1), **CC BY-SA 2.0** (1) and **CC BY-SA 4.0** (2) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–4, and none carries a watermark or a recognisable face close-up. All were cropped to 3:2 and resized to 1600 px; the CC BY-SA images are derivatives shared under the same licence.
+
 All images were downloaded from the official API/CDN or Wikimedia Commons and converted to WebP (long edge 1600 px; three gochujang portraits cropped to 3:2 at 720 × 480; the sesame oil bottle 1200 px wide; the dried-kelp image 1400 × 933; square Wikimedia originals cropped to 3:2). No watermarks from stock agencies, no close-up faces of identifiable people, no photos from other blogs.
 
 | File | Dimensions | Size | Title | Photographer | Photo Korea ID | Original date | License | Used on |
@@ -54,6 +56,14 @@ All images were downloaded from the official API/CDN or Wikimedia Commons and co
 | `jeon-green-pancake.webp` | 1600 × 1200 | 153 KB | Jeon, Korean pancake | karendotcom127 | — (Wikimedia Commons: `Korean pancake-Jeon-01.jpg`) | 2007-04-22 | CC BY 2.0 | Article 4 — jeon section |
 | `sujeo-spoon-chopsticks.webp` | 1600 × 1067 | 13 KB | Sujeo (spoon and chopsticks) | 국립국어원 (National Institute of Korean Language) | — (Wikimedia Commons: `Sujeo (spoon and chopsticks).jpg`) | 2010-12-19 | CC BY-SA 2.0 KR | Article 4 — sujeo section |
 | `table-setting-rice-soup.webp` | 1600 × 1200 | 97 KB | Korean table setting | Alan Chan | — (Wikimedia Commons: `Korean table setting-01.jpg`) | 2008-04-28 | CC BY-SA 2.0 | Article 4 — table setting section |
+| `chilseong-pojangmacha-street.webp` | 1600 × 1067 | 234 KB | Chilseong Market Pojangmacha Street | Choi2451 | — (Wikimedia Commons: `Chilseong Market Pojangmacha Street.jpg`) | 2016-10-07 | CC BY-SA 4.0 | Article 5 — cover (cropped 3:2) |
+| `gwangjang-market-alley.webp` | 1600 × 1067 | 415 KB | Gwangjang Market, Seoul 02 | Bgag | — (Wikimedia Commons: `Gwangjang Market, Seoul 02.jpg`) | 2022-09-26 | CC0 | Article 5 — market alleys section (cropped 3:2) |
+| `tteokbokki-tray.webp` | 1600 × 1067 | 140 KB | Tteok-bokki 1 | Jens Ohlig | — (Wikimedia Commons: `Tteok-bokki 1.jpg`) | 2007-04-01 | CC BY-SA 2.0 | Article 5 — tteokbokki section (cropped 3:2) |
+| `eomuk-fishcake-trays.webp` | 1600 × 1067 | 130 KB | 2020-03-11 12.25.07 분식집 오뎅 | MatthieuRicard | — (Wikimedia Commons: `2020-03-11 12.25.07 분식집 오뎅.jpg`) | 2020-03-11 | CC0 | Article 5 — eomuk section (cropped 3:2) |
+| `sundae-plate-jeonju.webp` | 1600 × 1067 | 213 KB | 20240725 Jeonju southern market - Pisundae 2 | Jjw | — (Wikimedia Commons: `20240725 Jeonju southern market - Pisundae 2.jpg`) | 2024-07-27 | CC BY 4.0 | Article 5 — sundae section (cropped 3:2) |
+| `gimbap-rolls.webp` | 1600 × 1067 | 245 KB | Gimbap 5 | junho306 | — (Wikimedia Commons: `Gimbap 5.jpg`) | 2015-05-02 | CC0 | Article 5 — gimbap section (cropped 3:2) |
+| `hotteok-griddle.webp` | 1600 × 1060 | 128 KB | Hotteok 2 | Sandra Vallaure | — (Wikimedia Commons: `Hotteok 2.jpg`) | 2013-11-17 | CC BY 2.0 | Article 5 — winter snacks section (cropped 3:2) |
+| `bindaetteok-basket.webp` | 1600 × 1067 | 174 KB | Bindaetteok a0 | CYAN | — (Wikimedia Commons: `Bindaetteok a0.jpg`) | 2017-08-18 | CC BY-SA 4.0 | Article 5 — bindaetteok section (cropped 3:2) |
 
 ## How to verify a Photo Korea image
 
@@ -95,4 +105,19 @@ All 8 images below were checked on Wikimedia Commons for licence and author befo
 
 Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (resized WebP files) are shared under the same licence.
 
-— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4).
+## Wikimedia Commons images (Article 5) — licence links
+
+All 8 images below were checked on Wikimedia Commons for licence and author before use. File pages:
+
+- `Chilseong Market Pojangmacha Street.jpg` — https://commons.wikimedia.org/wiki/File:Chilseong_Market_Pojangmacha_Street.jpg — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- `Gwangjang Market, Seoul 02.jpg` — https://commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_02.jpg — CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- `Tteok-bokki 1.jpg` — https://commons.wikimedia.org/wiki/File:Tteok-bokki_1.jpg — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+- `2020-03-11 12.25.07 분식집 오뎅.jpg` — https://commons.wikimedia.org/wiki/File:2020-03-11_12.25.07_%EB%B6%84%EC%8B%9D%EC%A7%91_%EC%98%A4%EB%8E%85.jpg — CC0 1.0
+- `20240725 Jeonju southern market - Pisundae 2.jpg` — https://commons.wikimedia.org/wiki/File:20240725_Jeonju_southern_market_-_Pisundae_2.jpg — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- `Gimbap 5.jpg` — https://commons.wikimedia.org/wiki/File:Gimbap_5.jpg — CC0 1.0
+- `Hotteok 2.jpg` — https://commons.wikimedia.org/wiki/File:Hotteok_2.jpg — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+- `Bindaetteok a0.jpg` — https://commons.wikimedia.org/wiki/File:Bindaetteok_a0.jpg — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+
+Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
+
+— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4), updated 27 December 2026 (Article 5).

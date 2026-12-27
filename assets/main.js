@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korean-street-food-pojangmacha-market-dining-guide.html',
+      category: 'dining',
+      categoryLabel: 'Dining',
+      kicker: 'The street table',
+      title: 'Korean Street Food, Market Alleys & Pojangmacha: How to Order, Pay & Eat Like a Local',
+      shortTitle: 'Korean street food, market alleys & pojangmacha: how to order, pay and eat',
+      excerpt: 'The three kinds of Korean street food — market food alleys, pojangmacha tent bars and night-market stalls — plus a dish-by-dish guide to tteokbokki, eomuk, sundae, twigim, gimbap, bindaetteok, hotteok and dak-kkochi, how to order and pay, the cup and skewer etiquette, hygiene signals and dietary checks.',
+      image: 'images/chilseong-pojangmacha-street.webp',
+      imageAlt: 'A row of tented pojangmacha food stalls glowing along a wet street at night in Chilseong Market, with reflections on the road',
+      date: '2026-12-27T17:30:00+09:00',
+      displayDate: '27 December 2026',
+      readTime: '19 min read'
+    },
+    {
       slug: 'korean-banchan-culture-table-etiquette.html',
       category: 'culture',
       categoryLabel: 'Culture',
