@@ -8,6 +8,8 @@ The 8 images for Article 4 (banchan culture & table etiquette) are also from **W
 
 The 8 images for Article 5 (Korean street food, market alleys & pojangmacha) are from **Wikimedia Commons** — **CC0** (3), **CC BY 2.0** (1), **CC BY 4.0** (1), **CC BY-SA 2.0** (1) and **CC BY-SA 4.0** (2) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–4, and none carries a watermark or a recognisable face close-up. All were cropped to 3:2 and resized to 1600 px; the CC BY-SA images are derivatives shared under the same licence.
 
+The 8 images for Article 6 (Korean rice, noodles & seaweed pantry guide) are from **Wikimedia Commons** — **CC0** (5), **CC BY 4.0** (1), **CC BY-SA 2.0** (1) and **CC BY-SA 2.0 KR** (1) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–5, and none carries a watermark or a recognisable face close-up. All were cropped to 3:2 and resized to 1600 px; the CC BY and CC BY-SA images are derivatives shared under the same licence.
+
 All images were downloaded from the official API/CDN or Wikimedia Commons and converted to WebP (long edge 1600 px; three gochujang portraits cropped to 3:2 at 720 × 480; the sesame oil bottle 1200 px wide; the dried-kelp image 1400 × 933; square Wikimedia originals cropped to 3:2). No watermarks from stock agencies, no close-up faces of identifiable people, no photos from other blogs.
 
 | File | Dimensions | Size | Title | Photographer | Photo Korea ID | Original date | License | Used on |
@@ -64,6 +66,14 @@ All images were downloaded from the official API/CDN or Wikimedia Commons and co
 | `gimbap-rolls.webp` | 1600 × 1067 | 245 KB | Gimbap 5 | junho306 | — (Wikimedia Commons: `Gimbap 5.jpg`) | 2015-05-02 | CC0 | Article 5 — gimbap section (cropped 3:2) |
 | `hotteok-griddle.webp` | 1600 × 1060 | 128 KB | Hotteok 2 | Sandra Vallaure | — (Wikimedia Commons: `Hotteok 2.jpg`) | 2013-11-17 | CC BY 2.0 | Article 5 — winter snacks section (cropped 3:2) |
 | `bindaetteok-basket.webp` | 1600 × 1067 | 174 KB | Bindaetteok a0 | CYAN | — (Wikimedia Commons: `Bindaetteok a0.jpg`) | 2017-08-18 | CC BY-SA 4.0 | Article 5 — bindaetteok section (cropped 3:2) |
+| `short-grain-rice-japonica.webp` | 1600 × 1067 | 34 KB | Short-grain rice (japonica) | ch1310 | — (Wikimedia Commons: `Short-grain rice (japonica).jpg`) | 2015-09-05 | CC0 | Article 6 — cover (cropped 3:2) |
+| `dangmyeon-glass-noodles.webp` | 1600 × 1065 | 84 KB | Dangmyeon | 국립국어원 (National Institute of Korean Language) | — (Wikimedia Commons: `Dangmyeon.jpg`) | 2013-10-25 | CC BY-SA 2.0 KR | Article 6 — dangmyeon section (cropped 3:2) |
+| `five-colour-somyeon.webp` | 1600 × 1067 | 133 KB | Five-colour somyeon 1 | Phonet | — (Wikimedia Commons: `Five-colour somyeon 1.jpg`) | 2018-01-04 | CC0 | Article 6 — wheat noodle section (cropped 3:2) |
+| `ramyeon-supermarket-shelf.webp` | 1600 × 1067 | 389 KB | Instant ramen shelf in a supermarket in South Korea | FriedC | — (Wikimedia Commons: `Instant ramen shelf in a supermarket in South Korea.jpg`) | 2026-12-17 | CC0 | Article 6 — ramyeon section (cropped 3:2) |
+| `dasima-kelp-harvest.webp` | 1600 × 1067 | 71 KB | Dasima 2 | freddy an | — (Wikimedia Commons: `Dasima 2.jpg`) | 2015-07-14 | CC0 | Article 6 — dashima section (cropped 3:2) |
+| `myeolchi-dried-anchovies.webp` | 1600 × 1067 | 201 KB | Myeolchi | Johnny Silvercloud | — (Wikimedia Commons: `Myeolchi.jpg`) | 2014-11-07 | CC BY-SA 2.0 | Article 6 — myeolchi section (cropped 3:2) |
+| `gim-seaweed-sheets.webp` | 1600 × 1066 | 41 KB | Korean seaweed Gim | Startandstar | — (Wikimedia Commons: `Korean seaweed Gim.jpg`) | 2024-02-06 | CC0 | Article 6 — gim section (cropped 3:2) |
+| `miyeok-guk-bowl.webp` | 1600 × 1067 | 171 KB | Miyeok Guk | Jaydub666 | — (Wikimedia Commons: `Miyeok Guk.jpg`) | 2026-09-05 | CC BY 4.0 | Article 6 — miyeok section (cropped 3:2) |
 
 ## How to verify a Photo Korea image
 
@@ -120,4 +130,19 @@ All 8 images below were checked on Wikimedia Commons for licence and author befo
 
 Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
 
-— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4), updated 27 December 2026 (Article 5).
+## Wikimedia Commons images (Article 6) — licence links
+
+All 8 images below were checked on Wikimedia Commons for licence and author before use. File pages:
+
+- `Short-grain rice (japonica).jpg` — https://commons.wikimedia.org/wiki/File:Short-grain_rice_(japonica).jpg — CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- `Dangmyeon.jpg` — https://commons.wikimedia.org/wiki/File:Dangmyeon.jpg — CC BY-SA 2.0 KR (https://creativecommons.org/licenses/by-sa/2.0/kr/)
+- `Five-colour somyeon 1.jpg` — https://commons.wikimedia.org/wiki/File:Five-colour_somyeon_1.jpg — CC0 1.0
+- `Instant ramen shelf in a supermarket in South Korea.jpg` — https://commons.wikimedia.org/wiki/File:Instant_ramen_shelf_in_a_supermarket_in_South_Korea.jpg — CC0 1.0
+- `Dasima 2.jpg` — https://commons.wikimedia.org/wiki/File:Dasima_2.jpg — CC0 1.0
+- `Myeolchi.jpg` — https://commons.wikimedia.org/wiki/File:Myeolchi.jpg — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+- `Korean seaweed Gim.jpg` — https://commons.wikimedia.org/wiki/File:Korean_seaweed_Gim.jpg — CC0 1.0
+- `Miyeok Guk.jpg` — https://commons.wikimedia.org/wiki/File:Miyeok_Guk.jpg — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
+
+— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4), updated 27 December 2026 (Article 5), updated 28 December 2026 (Article 6).

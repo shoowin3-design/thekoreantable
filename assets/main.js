@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korean-rice-noodles-seaweed-pantry-guide.html',
+      category: 'pantry',
+      categoryLabel: 'Pantry',
+      kicker: 'The dry shelf',
+      title: 'Korean Rice, Noodles & Seaweed Pantry Guide: Short-Grain Rice, Dangmyeon, Ramyeon, Gim & Dashima',
+      shortTitle: 'Korean rice, noodles & seaweed pantry guide: ssal, dangmyeon, ramyeon, gim & dashima',
+      excerpt: 'The dry side of a Korean pantry — short-grain rice, black and mixed grains, dangmyeon, somyeon, kalguksu and naengmyeon noodles, packet ramyeon, dried dashima, myeolchi and shiitake broth bases, gim and miyeok — with how to read the labels, how to store each one, and the gluten and allergy checks worth making.',
+      image: 'images/short-grain-rice-japonica.webp',
+      imageAlt: 'A small pile of raw short-grain japonica rice on a white surface, grains scattered around it',
+      date: '2026-12-28T17:30:00+09:00',
+      displayDate: '28 December 2026',
+      readTime: '18 min read'
+    },
+    {
       slug: 'korean-street-food-pojangmacha-market-dining-guide.html',
       category: 'dining',
       categoryLabel: 'Dining',
