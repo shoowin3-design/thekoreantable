@@ -10,6 +10,8 @@ The 8 images for Article 5 (Korean street food, market alleys & pojangmacha) are
 
 The 8 images for Article 6 (Korean rice, noodles & seaweed pantry guide) are from **Wikimedia Commons** — **CC0** (5), **CC BY 4.0** (1), **CC BY-SA 2.0** (1) and **CC BY-SA 2.0 KR** (1) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–5, and none carries a watermark or a recognisable face close-up. All were cropped to 3:2 and resized to 1600 px; the CC BY and CC BY-SA images are derivatives shared under the same licence.
 
+The 8 images for Article 7 (Korean savoury pancakes: jeon, pajeon & kimchijeon) are from **Wikimedia Commons** — **CC0** (3), **CC BY 2.0** (4) and **CC BY-SA 4.0** (1) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–6, and none carries a watermark or a recognisable face close-up. All were cropped to 3:2 and resized to 1600 px; the CC BY and CC BY-SA images are derivatives shared under the same licence.
+
 All images were downloaded from the official API/CDN or Wikimedia Commons and converted to WebP (long edge 1600 px; three gochujang portraits cropped to 3:2 at 720 × 480; the sesame oil bottle 1200 px wide; the dried-kelp image 1400 × 933; square Wikimedia originals cropped to 3:2). No watermarks from stock agencies, no close-up faces of identifiable people, no photos from other blogs.
 
 | File | Dimensions | Size | Title | Photographer | Photo Korea ID | Original date | License | Used on |
@@ -74,6 +76,14 @@ All images were downloaded from the official API/CDN or Wikimedia Commons and co
 | `myeolchi-dried-anchovies.webp` | 1600 × 1067 | 201 KB | Myeolchi | Johnny Silvercloud | — (Wikimedia Commons: `Myeolchi.jpg`) | 2014-11-07 | CC BY-SA 2.0 | Article 6 — myeolchi section (cropped 3:2) |
 | `gim-seaweed-sheets.webp` | 1600 × 1066 | 41 KB | Korean seaweed Gim | Startandstar | — (Wikimedia Commons: `Korean seaweed Gim.jpg`) | 2024-02-06 | CC0 | Article 6 — gim section (cropped 3:2) |
 | `miyeok-guk-bowl.webp` | 1600 × 1067 | 171 KB | Miyeok Guk | Jaydub666 | — (Wikimedia Commons: `Miyeok Guk.jpg`) | 2026-09-05 | CC BY 4.0 | Article 6 — miyeok section (cropped 3:2) |
+| `kimchijeon-kimchi-pancake.webp` | 1600 × 1067 | 175 KB | Kimchibuchimgae (kimchi pancake) | sharonang | — (Wikimedia Commons: `Kimchibuchimgae (kimchi pancake).jpg`) | 2016-04-26 | CC0 | Article 7 — cover |
+| `jeon-assorted-modum-platter.webp` | 1600 × 1067 | 218 KB | 무등산모둠전 | *Youngjin | — (Wikimedia Commons: `무등산모둠전.jpg`) | 2025-06-28 | CC BY-SA 4.0 | Article 7 — jeon family section (cropped 3:2) |
+| `pajeon-scallion-seafood.webp` | 1600 × 1067 | 254 KB | Pajeon | Brücke-Osteuropa | — (Wikimedia Commons: `Pajeon.jpg`) | 2011-06-09 | CC0 | Article 7 — haemul pajeon section (cropped 3:2) |
+| `haemul-pajeon-making-pan.webp` | 1600 × 1067 | 94 KB | Haemul-pajeon making | USAG- Humphreys | — (Wikimedia Commons: `Haemul-pajeon making.jpg`) | 2011-10-15 | CC BY 2.0 | Article 7 — frying section (cropped 3:2) |
+| `hobakjeon-zucchini-pancake.webp` | 1600 × 1067 | 103 KB | Hobak-jeon | hyun chun kim | — (Wikimedia Commons: `Hobak-jeon.jpg`) | 2017-06-10 | CC0 | Article 7 — vegetable jeon section (cropped 3:2) |
+| `kkaennipjeon-perilla-leaf.webp` | 1600 × 1067 | 47 KB | Kkaennipjeon (perilla) | Hyeon-Jeong Suk | — (Wikimedia Commons: `Kkaennipjeon (perilla).jpg`) | 2013-06-12 | CC BY 2.0 | Article 7 — vegetable jeon section (cropped 3:2) |
+| `gamjajeon-potato-pancake.webp` | 1600 × 1067 | 77 KB | Gamja-jeon 2 | Chloe Lim | — (Wikimedia Commons: `Gamja-jeon 2.jpg`) | 2011-09-05 | CC BY 2.0 | Article 7 — gamjajeon section (cropped 3:2) |
+| `donggeurangttaeng-meat-jeon.webp` | 1600 × 1067 | 112 KB | Donggeurang-ttaeng | Chloe Lim | — (Wikimedia Commons: `Donggeurang-ttaeng.jpg`) | 2011-11-01 | CC BY 2.0 | Article 7 — donggeurangttaeng section (cropped 3:2) |
 
 ## How to verify a Photo Korea image
 
@@ -145,4 +155,19 @@ All 8 images below were checked on Wikimedia Commons for licence and author befo
 
 Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
 
-— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4), updated 27 December 2026 (Article 5), updated 28 December 2026 (Article 6).
+## Wikimedia Commons images (Article 7) — licence links
+
+All 8 images below were checked on Wikimedia Commons for licence and author before use. File pages:
+
+- `Kimchibuchimgae (kimchi pancake).jpg` — https://commons.wikimedia.org/wiki/File:Kimchibuchimgae_(kimchi_pancake).jpg — CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- `무등산모둠전.jpg` — https://commons.wikimedia.org/wiki/File:%EB%AC%B4%EB%93%B1%EC%82%B0%EB%AA%A8%EB%91%A0%EC%A0%84.jpg — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- `Pajeon.jpg` — https://commons.wikimedia.org/wiki/File:Pajeon.jpg — CC0 1.0
+- `Haemul-pajeon making.jpg` — https://commons.wikimedia.org/wiki/File:Haemul-pajeon_making.jpg — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+- `Hobak-jeon.jpg` — https://commons.wikimedia.org/wiki/File:Hobak-jeon.jpg — CC0 1.0
+- `Kkaennipjeon (perilla).jpg` — https://commons.wikimedia.org/wiki/File:Kkaennipjeon_(perilla).jpg — CC BY 2.0
+- `Gamja-jeon 2.jpg` — https://commons.wikimedia.org/wiki/File:Gamja-jeon_2.jpg — CC BY 2.0
+- `Donggeurang-ttaeng.jpg` — https://commons.wikimedia.org/wiki/File:Donggeurang-ttaeng.jpg — CC BY 2.0
+
+Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
+
+— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4), updated 27 December 2026 (Article 5), updated 28 December 2026 (Article 6), updated 29 December 2026 (Article 7).

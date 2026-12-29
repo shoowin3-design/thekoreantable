@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korean-jeon-pajeon-kimchijeon-home-cooking-guide.html',
+      category: 'homecooking',
+      categoryLabel: 'Home Cooking',
+      kicker: 'The frying pan',
+      title: 'Korean Savory Pancakes (Jeon & Pajeon): A Home Cook\'s Guide to Batter Ratios, Kimchijeon, Haemul Pajeon & Crispy Frying',
+      shortTitle: 'Korean savory pancakes (jeon & pajeon): batter ratios, kimchijeon, haemul pajeon & crispy frying',
+      excerpt: 'How jeon, pajeon and buchimgae differ, the batter ratios for buchimgaru, flour, starch and ice water, then kimchijeon, haemul pajeon, hobakjeon, kkaennipjeon, gochujeon, gamjajeon and donggeurangttaeng — with pan heat, cho-ganjang dipping sauce, storing and reheating, and gluten-free and plant-based swaps.',
+      image: 'images/kimchijeon-kimchi-pancake.webp',
+      imageAlt: 'A round, red-orange kimchi pancake (kimchijeon) on a white plate with a small bowl of soy dipping sauce in the centre, set on a wooden table',
+      date: '2026-12-29T17:30:00+09:00',
+      displayDate: '29 December 2026',
+      readTime: '17 min read'
+    },
+    {
       slug: 'korean-rice-noodles-seaweed-pantry-guide.html',
       category: 'pantry',
       categoryLabel: 'Pantry',
