@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korean-holiday-seasonal-food-culture-guide.html',
+      category: 'culture',
+      categoryLabel: 'Culture',
+      kicker: 'The holiday table',
+      title: 'Korean Holiday & Seasonal Foods: Tteokguk, Songpyeon, Patjuk, Samgyetang & Celebration Tables',
+      shortTitle: 'Korean holiday & seasonal foods: tteokguk, songpyeon, patjuk, samgyetang & celebration tables',
+      excerpt: 'The Korean food year, festival by festival — Seollal tteokguk and mandu, Jeongwol Daeboreum ogokbap, bureom and namul, Chuseok songpyeon and charye, Dongji patjuk, Sambok samgyetang and naengmyeon, birthday miyeokguk and dol tables — with seasonal tables, regional variations, etiquette and allergy checks.',
+      image: 'images/tteokguk-new-year-soup.webp',
+      imageAlt: 'A white bowl of tteokguk — oval slices of rice cake in a clear beef broth topped with shredded yellow egg garnish, white egg ribbons, gim strips and a slice of beef — on a red lacquered table',
+      date: '2026-12-30T17:30:00+09:00',
+      displayDate: '30 December 2026',
+      readTime: '16 min read'
+    },
+    {
       slug: 'korean-jeon-pajeon-kimchijeon-home-cooking-guide.html',
       category: 'homecooking',
       categoryLabel: 'Home Cooking',

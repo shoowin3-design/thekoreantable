@@ -12,6 +12,8 @@ The 8 images for Article 6 (Korean rice, noodles & seaweed pantry guide) are fro
 
 The 8 images for Article 7 (Korean savoury pancakes: jeon, pajeon & kimchijeon) are from **Wikimedia Commons** — **CC0** (3), **CC BY 2.0** (4) and **CC BY-SA 4.0** (1) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–6, and none carries a watermark or a recognisable face close-up. All were cropped to 3:2 and resized to 1600 px; the CC BY and CC BY-SA images are derivatives shared under the same licence.
 
+The 8 images for Article 8 (Korean holiday & seasonal foods: tteokguk, songpyeon, patjuk, samgyetang & celebration tables) are from **Wikimedia Commons** — **CC0** (5) and **CC BY-SA 2.0** (3) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–7, and none carries a watermark or a recognisable face close-up. All were cropped to 3:2 and resized to 1600 px; the CC BY-SA images are derivatives shared under the same licence.
+
 All images were downloaded from the official API/CDN or Wikimedia Commons and converted to WebP (long edge 1600 px; three gochujang portraits cropped to 3:2 at 720 × 480; the sesame oil bottle 1200 px wide; the dried-kelp image 1400 × 933; square Wikimedia originals cropped to 3:2). No watermarks from stock agencies, no close-up faces of identifiable people, no photos from other blogs.
 
 | File | Dimensions | Size | Title | Photographer | Photo Korea ID | Original date | License | Used on |
@@ -84,6 +86,14 @@ All images were downloaded from the official API/CDN or Wikimedia Commons and co
 | `kkaennipjeon-perilla-leaf.webp` | 1600 × 1067 | 47 KB | Kkaennipjeon (perilla) | Hyeon-Jeong Suk | — (Wikimedia Commons: `Kkaennipjeon (perilla).jpg`) | 2013-06-12 | CC BY 2.0 | Article 7 — vegetable jeon section (cropped 3:2) |
 | `gamjajeon-potato-pancake.webp` | 1600 × 1067 | 77 KB | Gamja-jeon 2 | Chloe Lim | — (Wikimedia Commons: `Gamja-jeon 2.jpg`) | 2011-09-05 | CC BY 2.0 | Article 7 — gamjajeon section (cropped 3:2) |
 | `donggeurangttaeng-meat-jeon.webp` | 1600 × 1067 | 112 KB | Donggeurang-ttaeng | Chloe Lim | — (Wikimedia Commons: `Donggeurang-ttaeng.jpg`) | 2011-11-01 | CC BY 2.0 | Article 7 — donggeurangttaeng section (cropped 3:2) |
+| `tteokguk-new-year-soup.webp` | 1600 × 1067 | 111 KB | Tteokguk | soscs | — (Wikimedia Commons: `Tteokguk.jpg`) | 2015-02-27 | CC0 | Article 8 — cover (cropped 3:2) |
+| `tteok-mandu-guk-bowl.webp` | 1600 × 1067 | 83 KB | Korean.food-Tteok.mandu.guk-01 | stuart_spivack | — (Wikimedia Commons: `Korean.food-Tteok.mandu.guk-01.jpg`) | 2006-01-22 | CC BY-SA 2.0 | Article 8 — Seollal section (cropped 3:2) |
+| `ogokbap-boreum-namul.webp` | 1600 × 1067 | 211 KB | Ogokbap(five-grain rice) boreum namul | jyleen21 | — (Wikimedia Commons: `Ogokbap(five-grain rice) boreum namul.jpg`) | 2009-02-09 | CC0 | Article 8 — Daeboreum section (cropped 3:2) |
+| `chuseok-songpyeon-plate.webp` | 1600 × 1067 | 107 KB | Chuseok Songpyeon | Korea.net / Korean Culture and Information Service | — (Wikimedia Commons: `Chuseok Songpyeon.jpg`) | 2018-09-12 | CC BY-SA 2.0 | Article 8 — Chuseok section (cropped 3:2) |
+| `charye-sang-ancestral-table.webp` | 1600 × 1067 | 148 KB | Charye-sang | jinsoo jang | — (Wikimedia Commons: `Charye-sang.jpg`) | 2015-02-19 | CC0 | Article 8 — Chuseok charye section (cropped 3:2) |
+| `patjuk-red-bean-porridge.webp` | 1600 × 1067 | 121 KB | Patjuk | wizdata | — (Wikimedia Commons: `Patjuk.jpg`) | 2007-12-13 | CC0 | Article 8 — Dongji section (cropped 3:2) |
+| `samgyetang-ginseng-chicken.webp` | 1600 × 1067 | 301 KB | Samgye-tang 2 | wizdata | — (Wikimedia Commons: `Samgye-tang 2.jpg`) | 2007-10-25 | CC0 | Article 8 — Sambok section (cropped 3:2) |
+| `sikhye-rice-punch-bowl.webp` | 1600 × 1067 | 335 KB | Korean.dessert-Sikhye-01 | ayustety | — (Wikimedia Commons: `Korean.dessert-Sikhye-01.jpg`) | 2007-09-15 | CC BY-SA 2.0 | Article 8 — birthdays section (cropped 3:2) |
 
 ## How to verify a Photo Korea image
 
@@ -170,4 +180,19 @@ All 8 images below were checked on Wikimedia Commons for licence and author befo
 
 Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
 
-— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4), updated 27 December 2026 (Article 5), updated 28 December 2026 (Article 6), updated 29 December 2026 (Article 7).
+## Wikimedia Commons images (Article 8) — licence links
+
+All 8 images below were checked on Wikimedia Commons for licence and author before use. File pages:
+
+- `Tteokguk.jpg` — https://commons.wikimedia.org/wiki/File:Tteokguk.jpg — CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- `Korean.food-Tteok.mandu.guk-01.jpg` — https://commons.wikimedia.org/wiki/File:Korean.food-Tteok.mandu.guk-01.jpg — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+- `Ogokbap(five-grain rice) boreum namul.jpg` — https://commons.wikimedia.org/wiki/File:Ogokbap(five-grain_rice)_boreum_namul.jpg — CC0 1.0
+- `Chuseok Songpyeon.jpg` — https://commons.wikimedia.org/wiki/File:Chuseok_Songpyeon.jpg — CC BY-SA 2.0
+- `Charye-sang.jpg` — https://commons.wikimedia.org/wiki/File:Charye-sang.jpg — CC0 1.0
+- `Patjuk.jpg` — https://commons.wikimedia.org/wiki/File:Patjuk.jpg — CC0 1.0
+- `Samgye-tang 2.jpg` — https://commons.wikimedia.org/wiki/File:Samgye-tang_2.jpg — CC0 1.0
+- `Korean.dessert-Sikhye-01.jpg` — https://commons.wikimedia.org/wiki/File:Korean.dessert-Sikhye-01.jpg — CC BY-SA 2.0
+
+Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
+
+— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4), updated 27 December 2026 (Article 5), updated 28 December 2026 (Article 6), updated 29 December 2026 (Article 7), updated 30 December 2026 (Article 8).
