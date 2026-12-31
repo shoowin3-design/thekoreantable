@@ -14,6 +14,8 @@ The 8 images for Article 7 (Korean savoury pancakes: jeon, pajeon & kimchijeon) 
 
 The 8 images for Article 8 (Korean holiday & seasonal foods: tteokguk, songpyeon, patjuk, samgyetang & celebration tables) are from **Wikimedia Commons** — **CC0** (5) and **CC BY-SA 2.0** (3) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–7, and none carries a watermark or a recognisable face close-up. All were cropped to 3:2 and resized to 1600 px; the CC BY-SA images are derivatives shared under the same licence.
 
+The 8 images for Article 9 (Korean noodle & mandu shops: kalguksu, naengmyeon, jajangmyeon, jjamppong & mandu) are from **Wikimedia Commons** — **CC0** (1), **CC BY 2.0** (4), **CC BY-SA 2.0** (2) and **CC BY-SA 4.0** (1) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–8, and none carries a watermark or a recognisable face close-up. All were cropped to 3:2 and resized to 1600 px; the CC BY and CC BY-SA images are derivatives shared under the same licence.
+
 All images were downloaded from the official API/CDN or Wikimedia Commons and converted to WebP (long edge 1600 px; three gochujang portraits cropped to 3:2 at 720 × 480; the sesame oil bottle 1200 px wide; the dried-kelp image 1400 × 933; square Wikimedia originals cropped to 3:2). No watermarks from stock agencies, no close-up faces of identifiable people, no photos from other blogs.
 
 | File | Dimensions | Size | Title | Photographer | Photo Korea ID | Original date | License | Used on |
@@ -94,6 +96,14 @@ All images were downloaded from the official API/CDN or Wikimedia Commons and co
 | `patjuk-red-bean-porridge.webp` | 1600 × 1067 | 121 KB | Patjuk | wizdata | — (Wikimedia Commons: `Patjuk.jpg`) | 2007-12-13 | CC0 | Article 8 — Dongji section (cropped 3:2) |
 | `samgyetang-ginseng-chicken.webp` | 1600 × 1067 | 301 KB | Samgye-tang 2 | wizdata | — (Wikimedia Commons: `Samgye-tang 2.jpg`) | 2007-10-25 | CC0 | Article 8 — Sambok section (cropped 3:2) |
 | `sikhye-rice-punch-bowl.webp` | 1600 × 1067 | 335 KB | Korean.dessert-Sikhye-01 | ayustety | — (Wikimedia Commons: `Korean.dessert-Sikhye-01.jpg`) | 2007-09-15 | CC BY-SA 2.0 | Article 8 — birthdays section (cropped 3:2) |
+| `kalguksu-noodle-bowl.webp` | 1600 × 1067 | 80 KB | Korean.noodle-Kalguksu-01 | jslander | — (Wikimedia Commons: `Korean.noodle-Kalguksu-01.jpg`) | 2007-07-07 | CC BY 2.0 | Article 9 — cover |
+| `kalguksu-mandu-bowl.webp` | 1600 × 1067 | 121 KB | Kalguksu 20230430 001 | Mobius6 | — (Wikimedia Commons: `Kalguksu 20230430 001.jpg`) | 2023-04-30 | CC BY-SA 4.0 | Article 9 — kalguksu section (cropped 3:2) |
+| `kalguksu-noodle-cutting.webp` | 1600 × 1067 | 101 KB | Korean noodles-Kalguksu-01 | Moody 75 | — (Wikimedia Commons: `Korean noodles-Kalguksu-01.jpg`) | 2008-02-01 | CC BY-SA 2.0 | Article 9 — kalguksu section (cropped 3:2) |
+| `mul-naengmyeon-bowl.webp` | 1600 × 1067 | 118 KB | Korean.cuisine-Mul.naengmyeon-02 | 南宮博士 (Gameimp) | — (Wikimedia Commons: `Korean.cuisine-Mul.naengmyeon-02.jpg`) | 2007-11-09 | CC BY-SA 2.0 | Article 9 — naengmyeon section |
+| `jajangmyeon-sauce-plate.webp` | 1600 × 1067 | 104 KB | Jajangmyeon by KFoodaddict | KFoodaddict | — (Wikimedia Commons: `Jajangmyeon by KFoodaddict.jpg`) | 2011-10-14 | CC BY 2.0 | Article 9 — jajangmyeon section |
+| `jjamppong-red-bowl.webp` | 1600 × 1067 | 247 KB | Jjamppong (Korean Chines seafood noodle soup) | Jungyeon | — (Wikimedia Commons: `Jjamppong (Korean Chines seafood noodle soup).jpg`) | 2015-12-01 | CC0 | Article 9 — jjamppong section (cropped 3:2) |
+| `mandu-kimchi-plate.webp` | 1600 × 1067 | 83 KB | Korean cuisine-Mandu and kimchi-01 | Norris Wong | — (Wikimedia Commons: `Korean cuisine-Mandu and kimchi-01.jpg`) | 2006-12-10 | CC BY 2.0 | Article 9 — mandu section (cropped 3:2) |
+| `mandu-guk-soup-bowl.webp` | 1600 × 1067 | 85 KB | Mandu-guk 1 | lazy fri13th | — (Wikimedia Commons: `Mandu-guk 1.jpg`) | 2019-01-26 | CC BY 2.0 | Article 9 — manduguk section (cropped 3:2) |
 
 ## How to verify a Photo Korea image
 
@@ -195,4 +205,19 @@ All 8 images below were checked on Wikimedia Commons for licence and author befo
 
 Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
 
-— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4), updated 27 December 2026 (Article 5), updated 28 December 2026 (Article 6), updated 29 December 2026 (Article 7), updated 30 December 2026 (Article 8).
+— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4), updated 27 December 2026 (Article 5), updated 28 December 2026 (Article 6), updated 29 December 2026 (Article 7), updated 30 December 2026 (Article 8), updated 31 December 2026 (Article 9).
+
+## Wikimedia Commons images (Article 9) — licence links
+
+All 8 images below were checked on Wikimedia Commons for licence and author before use. File pages:
+
+- `Korean.noodle-Kalguksu-01.jpg` — https://commons.wikimedia.org/wiki/File:Korean.noodle-Kalguksu-01.jpg — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+- `Kalguksu 20230430 001.jpg` — https://commons.wikimedia.org/wiki/File:Kalguksu_20230430_001.jpg — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- `Korean noodles-Kalguksu-01.jpg` — https://commons.wikimedia.org/wiki/File:Korean_noodles-Kalguksu-01.jpg — CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+- `Korean.cuisine-Mul.naengmyeon-02.jpg` — https://commons.wikimedia.org/wiki/File:Korean.cuisine-Mul.naengmyeon-02.jpg — CC BY-SA 2.0
+- `Jajangmyeon by KFoodaddict.jpg` — https://commons.wikimedia.org/wiki/File:Jajangmyeon_by_KFoodaddict.jpg — CC BY 2.0
+- `Jjamppong (Korean Chines seafood noodle soup).jpg` — https://commons.wikimedia.org/wiki/File:Jjamppong_(Korean_Chines_seafood_noodle_soup).jpg — CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- `Korean cuisine-Mandu and kimchi-01.jpg` — https://commons.wikimedia.org/wiki/File:Korean_cuisine-Mandu_and_kimchi-01.jpg — CC BY 2.0
+- `Mandu-guk 1.jpg` — https://commons.wikimedia.org/wiki/File:Mandu-guk_1.jpg — CC BY 2.0
+
+Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.

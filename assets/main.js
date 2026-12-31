@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korean-noodle-mandu-dining-guide.html',
+      category: 'dining',
+      categoryLabel: 'Dining',
+      kicker: 'The noodle counter',
+      title: 'Korean Noodle & Mandu Shops (Kalguksu, Naengmyeon, Jajangmyeon, Jjamppong & Mandu): How to Order, Customise & Dine Like a Local',
+      shortTitle: 'Korean noodle & mandu shops: kalguksu, naengmyeon, jajangmyeon, jjamppong & mandu — how to order',
+      excerpt: 'The four Korean noodle kitchens decoded — guksu-jip kalguksu and sujebi, naengmyeon-jip cold noodles with scissors, vinegar and mustard, Korean-Chinese jajangmyeon and jjamppong, and steamed, boiled or fried mandu — with kiosk and table ordering, self-service, solo dining, paying, phrases and allergy checks.',
+      image: 'images/kalguksu-noodle-bowl.webp',
+      imageAlt: 'A white bowl of kalguksu — knife-cut wheat noodles in a pale anchovy broth with zucchini, scallion and shredded gim — on a wooden table',
+      date: '2026-12-31T17:30:00+09:00',
+      displayDate: '31 December 2026',
+      readTime: '17 min read'
+    },
+    {
       slug: 'korean-holiday-seasonal-food-culture-guide.html',
       category: 'culture',
       categoryLabel: 'Culture',
