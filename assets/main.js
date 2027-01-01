@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korean-aromatics-chilis-vinegars-sweeteners-pantry-guide.html',
+      category: 'pantry',
+      categoryLabel: 'Pantry',
+      kicker: 'The second shelf',
+      title: 'Korean Aromatics, Chilis, Vinegars & Sweeteners Pantry Guide: Gochugaru, Maesil-cheong, Oligodang, Saeujeot & Perilla',
+      shortTitle: 'Korean aromatics, chilis, vinegars & sweeteners pantry guide: gochugaru, maesil-cheong, oligodang, saeujeot & perilla',
+      excerpt: 'The second Korean pantry shelf decoded — gochugaru grades and chilli swaps, garlic, ginger, scallion and onion prep, perilla seeds and perilla oil versus sesame oil, maesil-cheong, oligodang, mulyeot and jocheong, brown rice, apple and makgeolli vinegars, saeujeot, myeolchi and kkanari aekjeot — with storage, allergen checks and vegan swaps.',
+      image: 'images/gochugaru-plate.webp',
+      imageAlt: 'A white dish of gochugaru — coarse Korean red chilli flakes with visible seeds and pieces of dried chilli flesh — photographed from above',
+      date: '2027-01-01T17:30:00+09:00',
+      displayDate: '1 January 2027',
+      readTime: '21 min read'
+    },
+    {
       slug: 'korean-noodle-mandu-dining-guide.html',
       category: 'dining',
       categoryLabel: 'Dining',

@@ -16,6 +16,8 @@ The 8 images for Article 8 (Korean holiday & seasonal foods: tteokguk, songpyeon
 
 The 8 images for Article 9 (Korean noodle & mandu shops: kalguksu, naengmyeon, jajangmyeon, jjamppong & mandu) are from **Wikimedia Commons** — **CC0** (1), **CC BY 2.0** (4), **CC BY-SA 2.0** (2) and **CC BY-SA 4.0** (1) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–8, and none carries a watermark or a recognisable face close-up. All were cropped to 3:2 and resized to 1600 px; the CC BY and CC BY-SA images are derivatives shared under the same licence.
 
+The 8 images for Article 10 (Korean aromatics, chilis, vinegars & sweeteners pantry guide: gochugaru, maesil-cheong, oligodang, saeujeot & perilla) are from **Wikimedia Commons** — **CC0** (2), **CC BY 2.0** (1), **CC BY 2.0 KR** (1), **CC BY-SA 3.0** (1), **CC BY-SA 4.0** (1) and **CC BY-SA 2.0 KR** (2) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–9, and none carries a watermark or a recognisable face close-up. All were cropped to 3:2 and resized to 1600 px; the CC BY and CC BY-SA images are derivatives shared under the same licence.
+
 All images were downloaded from the official API/CDN or Wikimedia Commons and converted to WebP (long edge 1600 px; three gochujang portraits cropped to 3:2 at 720 × 480; the sesame oil bottle 1200 px wide; the dried-kelp image 1400 × 933; square Wikimedia originals cropped to 3:2). No watermarks from stock agencies, no close-up faces of identifiable people, no photos from other blogs.
 
 | File | Dimensions | Size | Title | Photographer | Photo Korea ID | Original date | License | Used on |
@@ -104,6 +106,14 @@ All images were downloaded from the official API/CDN or Wikimedia Commons and co
 | `jjamppong-red-bowl.webp` | 1600 × 1067 | 247 KB | Jjamppong (Korean Chines seafood noodle soup) | Jungyeon | — (Wikimedia Commons: `Jjamppong (Korean Chines seafood noodle soup).jpg`) | 2015-12-01 | CC0 | Article 9 — jjamppong section (cropped 3:2) |
 | `mandu-kimchi-plate.webp` | 1600 × 1067 | 83 KB | Korean cuisine-Mandu and kimchi-01 | Norris Wong | — (Wikimedia Commons: `Korean cuisine-Mandu and kimchi-01.jpg`) | 2006-12-10 | CC BY 2.0 | Article 9 — mandu section (cropped 3:2) |
 | `mandu-guk-soup-bowl.webp` | 1600 × 1067 | 85 KB | Mandu-guk 1 | lazy fri13th | — (Wikimedia Commons: `Mandu-guk 1.jpg`) | 2019-01-26 | CC BY 2.0 | Article 9 — manduguk section (cropped 3:2) |
+| `gochugaru-plate.webp` | 1600 × 1067 | 88 KB | Gochugaru | Stacy Spensley | — (Wikimedia Commons: `Gochugaru.jpg`) | 2011-04-01 | CC BY 2.0 | Article 10 — cover |
+| `korean-chili-flakes-closeup.webp` | 1600 × 1067 | 427 KB | Korean chilli powder | ASADAL, Inc. | — (Wikimedia Commons: `Korean chilli powder.jpg`) | 2009-08-13 | CC BY 2.0 KR | Article 10 — gochugaru grades section |
+| `garlic-bulbs-cloves.webp` | 1600 × 1067 | 78 KB | Garlic bulbs and cloves | Ivar Leidus | — (Wikimedia Commons: `Garlic bulbs and cloves.jpg`) | 2022-01-30 | CC BY-SA 4.0 | Article 10 — aromatics section |
+| `perilla-seeds.webp` | 1600 × 1067 | 150 KB | Perilla seeds | ally j | — (Wikimedia Commons: `Perilla seeds.jpg`) | 2018-09-12 | CC0 | Article 10 — perilla section (cropped 3:2) |
+| `maesilcheong-plum-syrup.webp` | 1600 × 1067 | 81 KB | Maesilcheong (plum syrup) preparation (Prunus mume) | 29cm | — (Wikimedia Commons: `Maesilcheong(plum syrup) preparation (Prunus mume).jpg`) | 2015-06-16 | CC BY-SA 3.0 | Article 10 — sweeteners section (cropped 3:2 from 16:9) |
+| `jocheong-rice-syrup.webp` | 1600 × 1067 | 45 KB | Jocheong (mulyeot) | 국립국어원 (National Institute of Korean Language) | — (Wikimedia Commons: `Jocheong (mulyeot).jpg`) | 2013-10-25 | CC BY-SA 2.0 KR | Article 10 — sweeteners section (cropped 3:2 from portrait) |
+| `korean-rice-vinegar-bottles.webp` | 1600 × 1067 | 187 KB | Korean Rice Vinegar | Brücke-Osteuropa | — (Wikimedia Commons: `Korean Rice Vinegar.jpg`) | 2011-06-09 | CC0 | Article 10 — vinegar section (cropped 3:2) |
+| `saeu-jeot-salted-shrimp.webp` | 1600 × 1067 | 32 KB | Saeu-jeot | 국립국어원 (National Institute of Korean Language) | — (Wikimedia Commons: `Saeu-jeot.jpg`) | before 2015-09-29 | CC BY-SA 2.0 KR | Article 10 — saeujeot section |
 
 ## How to verify a Photo Korea image
 
@@ -205,7 +215,7 @@ All 8 images below were checked on Wikimedia Commons for licence and author befo
 
 Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
 
-— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4), updated 27 December 2026 (Article 5), updated 28 December 2026 (Article 6), updated 29 December 2026 (Article 7), updated 30 December 2026 (Article 8), updated 31 December 2026 (Article 9).
+— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4), updated 27 December 2026 (Article 5), updated 28 December 2026 (Article 6), updated 29 December 2026 (Article 7), updated 30 December 2026 (Article 8), updated 31 December 2026 (Article 9), updated 1 January 2027 (Article 10).
 
 ## Wikimedia Commons images (Article 9) — licence links
 
@@ -219,5 +229,21 @@ All 8 images below were checked on Wikimedia Commons for licence and author befo
 - `Jjamppong (Korean Chines seafood noodle soup).jpg` — https://commons.wikimedia.org/wiki/File:Jjamppong_(Korean_Chines_seafood_noodle_soup).jpg — CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `Korean cuisine-Mandu and kimchi-01.jpg` — https://commons.wikimedia.org/wiki/File:Korean_cuisine-Mandu_and_kimchi-01.jpg — CC BY 2.0
 - `Mandu-guk 1.jpg` — https://commons.wikimedia.org/wiki/File:Mandu-guk_1.jpg — CC BY 2.0
+
+Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
+
+
+## Wikimedia Commons images (Article 10) — licence links
+
+All 8 images below were checked on Wikimedia Commons for licence and author before use. File pages:
+
+- `Gochugaru.jpg` — https://commons.wikimedia.org/wiki/File:Gochugaru.jpg — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+- `Korean chilli powder.jpg` — https://commons.wikimedia.org/wiki/File:Korean_chilli_powder.jpg — CC BY 2.0 KR (https://creativecommons.org/licenses/by/2.0/kr/)
+- `Garlic bulbs and cloves.jpg` — https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- `Perilla seeds.jpg` — https://commons.wikimedia.org/wiki/File:Perilla_seeds.jpg — CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- `Maesilcheong(plum syrup) preparation (Prunus mume).jpg` — https://commons.wikimedia.org/wiki/File:Maesilcheong(plum_syrup)_preparation_(Prunus_mume).jpg — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+- `Jocheong (mulyeot).jpg` — https://commons.wikimedia.org/wiki/File:Jocheong_(mulyeot).jpg — CC BY-SA 2.0 KR (https://creativecommons.org/licenses/by-sa/2.0/kr/)
+- `Korean Rice Vinegar.jpg` — https://commons.wikimedia.org/wiki/File:Korean_Rice_Vinegar.jpg — CC0 1.0
+- `Saeu-jeot.jpg` — https://commons.wikimedia.org/wiki/File:Saeu-jeot.jpg — CC BY-SA 2.0 KR (https://creativecommons.org/licenses/by-sa/2.0/kr/)
 
 Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
