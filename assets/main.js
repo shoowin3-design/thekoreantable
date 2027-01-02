@@ -12,6 +12,20 @@
 
   var SITE_ARTICLES = [
     {
+      slug: 'korean-jorim-jjim-bokkeum-home-cooking-guide.html',
+      category: 'homecooking',
+      categoryLabel: 'Home Cooking',
+      kicker: 'The braise and the stir-fry',
+      title: 'Korean Braised Dishes & Stir-Fries (Jorim, Jjim & Bokkeum): A Home Cook\'s Guide to Jeyuk-bokkeum, Galbi-jjim, Dak-galbi, Godeungeo-jorim, Jangjorim & Gamja-jorim',
+      shortTitle: 'Korean braised dishes & stir-fries (jorim, jjim & bokkeum): jeyuk-bokkeum, galbi-jjim, dak-galbi, godeungeo-jorim, jangjorim & gamja-jorim',
+      excerpt: 'How jorim, jjim and bokkeum differ — water, heat and time — then jeyuk-bokkeum, galbi-jjim, dak-galbi, godeungeo-jorim, jangjorim and gamja-jorim with workable sauce ratios, dubu-jorim, eomuk-bokkeum and myeolchi-bokkeum, troubleshooting, storage, allergen checks and plant-based swaps.',
+      image: 'images/galbijjim-braised-short-ribs.webp',
+      imageAlt: 'A dark bowl of galbi-jjim — braised beef short ribs in a glossy soy broth with chestnut, jujube, pine nuts and sliced scallion',
+      date: '2027-01-02T17:30:00+09:00',
+      displayDate: '2 January 2027',
+      readTime: '20 min read'
+    },
+    {
       slug: 'korean-aromatics-chilis-vinegars-sweeteners-pantry-guide.html',
       category: 'pantry',
       categoryLabel: 'Pantry',
@@ -234,7 +248,7 @@
   });
   document.querySelectorAll('[data-guide-count]').forEach(function (el) {
     var n = SITE_ARTICLES.length;
-    var words = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
+    var words = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven'];
     el.textContent = n < words.length ? words[n] : String(n);
   });
 

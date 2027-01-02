@@ -18,6 +18,8 @@ The 8 images for Article 9 (Korean noodle & mandu shops: kalguksu, naengmyeon, j
 
 The 8 images for Article 10 (Korean aromatics, chilis, vinegars & sweeteners pantry guide: gochugaru, maesil-cheong, oligodang, saeujeot & perilla) are from **Wikimedia Commons** — **CC0** (2), **CC BY 2.0** (1), **CC BY 2.0 KR** (1), **CC BY-SA 3.0** (1), **CC BY-SA 4.0** (1) and **CC BY-SA 2.0 KR** (2) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–9, and none carries a watermark or a recognisable face close-up. All were cropped to 3:2 and resized to 1600 px; the CC BY and CC BY-SA images are derivatives shared under the same licence.
 
+The 8 images for Article 11 (Korean braised dishes & stir-fries: jorim, jjim & bokkeum — jeyuk-bokkeum, galbi-jjim, dak-galbi, godeungeo-jorim, jangjorim, gamja-jorim) are from **Wikimedia Commons** — **CC0** (2), **CC BY 2.0** (3), **CC BY 4.0** (1) and **CC BY-SA 4.0** (2) — and each was checked on its file page for author and licence before use. None repeats an image from Articles 1–10, and none carries a watermark or a recognisable face close-up. All were cropped to 3:2 and resized to 1600 px; the CC BY and CC BY-SA images are derivatives shared under the same licence.
+
 All images were downloaded from the official API/CDN or Wikimedia Commons and converted to WebP (long edge 1600 px; three gochujang portraits cropped to 3:2 at 720 × 480; the sesame oil bottle 1200 px wide; the dried-kelp image 1400 × 933; square Wikimedia originals cropped to 3:2). No watermarks from stock agencies, no close-up faces of identifiable people, no photos from other blogs.
 
 | File | Dimensions | Size | Title | Photographer | Photo Korea ID | Original date | License | Used on |
@@ -114,6 +116,14 @@ All images were downloaded from the official API/CDN or Wikimedia Commons and co
 | `jocheong-rice-syrup.webp` | 1600 × 1067 | 45 KB | Jocheong (mulyeot) | 국립국어원 (National Institute of Korean Language) | — (Wikimedia Commons: `Jocheong (mulyeot).jpg`) | 2013-10-25 | CC BY-SA 2.0 KR | Article 10 — sweeteners section (cropped 3:2 from portrait) |
 | `korean-rice-vinegar-bottles.webp` | 1600 × 1067 | 187 KB | Korean Rice Vinegar | Brücke-Osteuropa | — (Wikimedia Commons: `Korean Rice Vinegar.jpg`) | 2011-06-09 | CC0 | Article 10 — vinegar section (cropped 3:2) |
 | `saeu-jeot-salted-shrimp.webp` | 1600 × 1067 | 32 KB | Saeu-jeot | 국립국어원 (National Institute of Korean Language) | — (Wikimedia Commons: `Saeu-jeot.jpg`) | before 2015-09-29 | CC BY-SA 2.0 KR | Article 10 — saeujeot section |
+| `galbijjim-braised-short-ribs.webp` | 1600 × 1067 | 169 KB | Galbi-jjim 3.jpg | lazy fri13th | — (Wikimedia Commons: `Galbi-jjim 3.jpg`) | 2019-04-07 | CC BY 2.0 | Article 11 — cover (cropped 3:2) |
+| `jeyuk-bokkeum-spicy-pork.webp` | 1600 × 1067 | 143 KB | Spicy pork bulgogi.jpg | P1898 | — (Wikimedia Commons: `Spicy pork bulgogi.jpg`) | 2026-02-22 | CC BY 4.0 | Article 11 — jeyuk-bokkeum section (cropped 3:2) |
+| `dak-galbi-chuncheon-pan.webp` | 1600 × 1067 | 126 KB | Chuncheon sizzling chicken (Dakgalbi).jpg | Fumikas Sagisavas | — (Wikimedia Commons: `Chuncheon sizzling chicken (Dakgalbi).jpg`) | 2025-02-03 | CC0 | Article 11 — dak-galbi section (cropped 3:2) |
+| `saengseon-jorim-braised-fish.webp` | 1600 × 1067 | 164 KB | Korean cuisine-Saengseon jorim-01.jpg | karendotcom127 | — (Wikimedia Commons: `Korean cuisine-Saengseon jorim-01.jpg`) | 2007-04-22 | CC BY 2.0 | Article 11 — godeungeo-jorim section (cropped 3:2) |
+| `jangjorim-braised-beef.webp` | 1600 × 1067 | 98 KB | Jangjorim 2.jpg | Malgalmang | — (Wikimedia Commons: `Jangjorim 2.jpg`) | 2018-11-07 | CC BY-SA 4.0 | Article 11 — jangjorim section (cropped 3:2) |
+| `kkwari-gochu-gamja-jorim.webp` | 1600 × 1067 | 143 KB | Kkwari-gochu-gamja-jorim.jpg | Scudsvlad | — (Wikimedia Commons: `Kkwari-gochu-gamja-jorim.jpg`) | 2020-12-02 | CC BY-SA 4.0 | Article 11 — gamja-jorim section (cropped 3:2) |
+| `eomuk-bokkeum-fishcake.webp` | 1600 × 1067 | 84 KB | Eomuk-bokkeum.jpg | Eunyoung Lee | — (Wikimedia Commons: `Eomuk-bokkeum.jpg`) | 2014-12-04 | CC0 | Article 11 — wider family section (cropped 3:2) |
+| `myeolchi-bokkeum-anchovies.webp` | 1600 × 1067 | 104 KB | Myeolchi-bokkeum 2.jpg | Eugene Kim | — (Wikimedia Commons: `Myeolchi-bokkeum 2.jpg`) | 2010-10-23 | CC BY 2.0 | Article 11 — wider family section (cropped 3:2) |
 
 ## How to verify a Photo Korea image
 
@@ -215,7 +225,7 @@ All 8 images below were checked on Wikimedia Commons for licence and author befo
 
 Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
 
-— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4), updated 27 December 2026 (Article 5), updated 28 December 2026 (Article 6), updated 29 December 2026 (Article 7), updated 30 December 2026 (Article 8), updated 31 December 2026 (Article 9), updated 1 January 2027 (Article 10).
+— Compiled 24 December 2026 (Articles 1–2), updated 24 December 2026 (Article 3), updated 26 December 2026 (Article 4), updated 27 December 2026 (Article 5), updated 28 December 2026 (Article 6), updated 29 December 2026 (Article 7), updated 30 December 2026 (Article 8), updated 31 December 2026 (Article 9), updated 1 January 2027 (Article 10), updated 2 January 2027 (Article 11).
 
 ## Wikimedia Commons images (Article 9) — licence links
 
@@ -245,5 +255,21 @@ All 8 images below were checked on Wikimedia Commons for licence and author befo
 - `Jocheong (mulyeot).jpg` — https://commons.wikimedia.org/wiki/File:Jocheong_(mulyeot).jpg — CC BY-SA 2.0 KR (https://creativecommons.org/licenses/by-sa/2.0/kr/)
 - `Korean Rice Vinegar.jpg` — https://commons.wikimedia.org/wiki/File:Korean_Rice_Vinegar.jpg — CC0 1.0
 - `Saeu-jeot.jpg` — https://commons.wikimedia.org/wiki/File:Saeu-jeot.jpg — CC BY-SA 2.0 KR (https://creativecommons.org/licenses/by-sa/2.0/kr/)
+
+Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
+
+
+## Wikimedia Commons images (Article 11) — licence links
+
+All 8 images below were checked on Wikimedia Commons for licence and author before use. File pages:
+
+- `Galbi-jjim 3.jpg` — https://commons.wikimedia.org/wiki/File:Galbi-jjim_3.jpg — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+- `Spicy pork bulgogi.jpg` — https://commons.wikimedia.org/wiki/File:Spicy_pork_bulgogi.jpg — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- `Chuncheon sizzling chicken (Dakgalbi).jpg` — https://commons.wikimedia.org/wiki/File:Chuncheon_sizzling_chicken_(Dakgalbi).jpg — CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- `Korean cuisine-Saengseon jorim-01.jpg` — https://commons.wikimedia.org/wiki/File:Korean_cuisine-Saengseon_jorim-01.jpg — CC BY 2.0
+- `Jangjorim 2.jpg` — https://commons.wikimedia.org/wiki/File:Jangjorim_2.jpg — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- `Kkwari-gochu-gamja-jorim.jpg` — https://commons.wikimedia.org/wiki/File:Kkwari-gochu-gamja-jorim.jpg — CC BY-SA 4.0
+- `Eomuk-bokkeum.jpg` — https://commons.wikimedia.org/wiki/File:Eomuk-bokkeum.jpg — CC0 1.0
+- `Myeolchi-bokkeum 2.jpg` — https://commons.wikimedia.org/wiki/File:Myeolchi-bokkeum_2.jpg — CC BY 2.0
 
 Captions on the article credit the author and licence for each photograph; CC BY-SA derivatives (cropped 3:2 and resized WebP files) are shared under the same licence.
